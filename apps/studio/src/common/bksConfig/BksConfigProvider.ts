@@ -17,7 +17,7 @@ export type IniArray = {
 };
 
 export interface ConfigEntryDetailWarning {
-  type: "unrecognized-key" | "system-user-conflict" | "unknown-allow-plugin";
+  type: "unrecognized-key" | "system-user-conflict" | "unknown-allow-plugin" | "deprecated-key";
   sourceName: "system" | "user";
   section: string;
   path: string;
@@ -206,7 +206,7 @@ export function convertKeybinding(
     if (target === "tabulator" && !modifierMap[key]) {
       mod = mod.toLowerCase();
     }
-    
+
     if (target === "ui" && !modifierMap[key]) {
       mod = _.upperFirst(mod.toLowerCase());
     }

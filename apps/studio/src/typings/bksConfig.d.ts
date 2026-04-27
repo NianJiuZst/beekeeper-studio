@@ -355,9 +355,9 @@ declare interface IBksConfig {
             manualCommit: string;
             manualRollback: string;
             openTableFilter: string;
-            primaryQueryAction: string|string[];
+            primaryQueryAction: string[];
             primaryQueryToFileAction: string;
-            secondaryQueryAction: string|string[];
+            secondaryQueryAction: string[];
             secondaryQueryToFileAction: string;
             selectEditor: string;
             selectNextResult: string;
